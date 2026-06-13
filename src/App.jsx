@@ -34,7 +34,7 @@ function App() {
                 </div>
               </div>
               <div className='profile_pic'>
-                <img id='profile_pic_css' src='public/photo_profile.jpg' />
+                <img id='profile_pic_css' src='/photo_profile.jpg' alt='profile'/>
               </div>
             </div>
 
