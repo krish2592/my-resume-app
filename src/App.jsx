@@ -22,6 +22,24 @@ function App() {
     "Basic Python",
   ];
 
+  const hobbies = [
+    "Badminton",
+    "Chess",
+    "Watching Movies",
+    "Listening Music",
+    "Gardnening"
+  ];
+
+  const others = [
+    "1st Prize in Departmental and College Technical Fest",
+    "Memebers of National Service Scheme",
+    "Participated in College Environment Program",
+    "Participated in Cancer Awareness Program",
+    "Mentoring Students",
+    "Member in Various College and Departmental Fest",
+    "etc"
+  ];
+
   return (
     <>
       <div className='main-container'>
@@ -283,11 +301,11 @@ function App() {
 
                 <div className="description">
                   <p>
-                    Designed and developed multiple full-stack web applications, 
-                    including a Product Management System, URL Shortener, 
-                    Book Management System, College Internship Portal, 
-                    and Blogging Platform, leveraging JavaScript, Node.js, 
-                    and MongoDB Atlas for scalable backend development 
+                    Designed and developed multiple full-stack web applications,
+                    including a Product Management System, URL Shortener,
+                    Book Management System, College Internship Portal,
+                    and Blogging Platform, leveraging JavaScript, Node.js,
+                    and MongoDB Atlas for scalable backend development
                     and data management.
                   </p>
                 </div>
@@ -356,6 +374,54 @@ function App() {
               </div>
             </div>
           </section>
+
+          <section className="content-section section skills" data-cg-sec="hobbies">
+            <article className="hobbies">
+              <h2 className="heading">
+                <span className="headingIcon">
+                  <i className="fa fa-bar-chart" aria-hidden="true"></i>
+                </span>
+                Hobbies
+              </h2>
+
+              <ul style={{ listStyle: 'none', padding: 0, margin: 0 }} className="sectionDetails skillRounded">
+                {hobbies.map((hobby, index) => (
+                  <li
+                    key={index}
+                    className="sectionDetails"
+                    data-cg-field="skills"
+                  >
+                    {hobby}
+                  </li>
+                ))}
+              </ul>
+            </article>
+          </section>
+
+
+          <section className="content-section section skills" data-cg-sec="others">
+            <article className="others">
+              <h2 className="heading">
+                <span className="headingIcon">
+                  <i className="fa fa-bar-chart" aria-hidden="true"></i>
+                </span>
+                Others School and College Achievement/Activity
+              </h2>
+
+              <ul style={{ listStyle: 'none', padding: 0, margin: 0 }} className="sectionDetails skillRounded">
+                {others.map((other, index) => (
+                  <li
+                    key={index}
+                    className="sectionDetails"
+                    data-cg-field="skills"
+                  >
+                    {other}
+                  </li>
+                ))}
+              </ul>
+            </article>
+          </section>
+
         </div>
       </div>
     </>
