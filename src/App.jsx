@@ -283,10 +283,12 @@ function App() {
 
                 <div className="description">
                   <p>
-                    Developed multiple full-stack mini-projects, including a Product
-                    Management System, URL Shortener, Book Management System, College
-                    Internship Portal, and Mini Blogging Platform using JavaScript,
-                    Node.js, and MongoDB Atlas Cloud.
+                    Designed and developed multiple full-stack web applications, 
+                    including a Product Management System, URL Shortener, 
+                    Book Management System, College Internship Portal, 
+                    and Blogging Platform, leveraging JavaScript, Node.js, 
+                    and MongoDB Atlas for scalable backend development 
+                    and data management.
                   </p>
                 </div>
               </div>
