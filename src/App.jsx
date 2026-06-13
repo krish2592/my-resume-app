@@ -33,7 +33,7 @@ function App() {
                   Sachin Kumar
                 </div>
               </div>
-              <div className='profile_pic'>
+              <div className='profile_pic photoBox phtoStyleR1 photoMedium'>
                 <img id='profile_pic_css' src='/photo_profile.jpg' alt='profile' />
               </div>
             </div>

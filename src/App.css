@@ -188,9 +188,7 @@
 
 
 
-------------------------------------------------------------------------- 
-
-.main-container {
+------------------------------------------------------------------------- .main-container {
   position: relative;
   width: 1500px;
   height: 100%;
@@ -214,15 +212,40 @@
   /* A4 at ~96 DPI */
   min-height: 1123px;
   margin: 0px auto;
-  background: white;
   padding: 1px;
   box-sizing: border-box;
+  background: rgb(255, 255, 255);
+  box-shadow: rgb(152, 152, 152) 0px 0px 14px;
+  border-radius: 4px;
 }
 
 .name-photo-container {
   width: 100%;
   display: flex;
   background-color: #479099;
+}
+
+.photoMedium {
+    width: 140px;
+    height: 140px;
+}
+
+.photoStyleR1 {
+    border-radius: 4px;
+}
+
+.photoBox {
+    width: 140px;
+    height: 140px;
+    background: #e9e8e8;
+    border: 1px solid #3C68B1;
+    overflow: hidden;
+}
+
+.photoBox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .name_header {
@@ -241,9 +264,6 @@
   padding: 0;
 }
 
-.profile_pic {
-  height: 150px;
-}
 
 #profile_pic_css {
   width: 140px;
@@ -255,12 +275,12 @@
 }
 
 p {
-    display: block;
-    margin-block-start: 1em;
-    margin-block-end: 1em;
-    margin-inline-start: 0px;
-    margin-inline-end: 0px;
-    unicode-bidi: isolate;
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  unicode-bidi: isolate;
 }
 
 .address {
@@ -269,7 +289,7 @@ p {
   align-items: center;
   gap: 20px;
   background-color: #D8A65D;
-  color: white;
+  color: black;
   font-size: 13px;
   line-height: 1.2;
   padding: 6px 25px;
@@ -281,128 +301,132 @@ p {
 
 .contact-info {
   display: flex;
-  gap: 25px; /* Space between phone and email */
+  gap: 25px;
+  /* Space between phone and email */
   align-items: center;
 }
 
 .address-text {
-  margin-right: 30px; /* Space between address and phone */
+  margin-right: 30px;
+  /* Space between address and phone */
 }
 
 
 .content-section {
-    padding: 0 25px 20px;
+  padding: 0 25px 20px;
 }
 
 .section h2 {
-    color: #D8A65D;
-    font-family: Arial;
-    font-size: 16px;
-    font-weight: 700;
-    margin-bottom: 12px;
+  color: #D8A65D;
+  font-family: Arial;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 12px;
 }
 
 .headingIcon {
-    text-align: center;
-    margin-right: 10px;
-    min-width: 15px;
-    display: inline-block;
+  text-align: center;
+  margin-right: 10px;
+  min-width: 15px;
+  display: inline-block;
 }
 
 .sectionDetails {
   margin-top: 21px;
 }
 
-.skillRounded, .skillRoundedBgcolor {
-    display: flex;
-    flex-wrap: wrap;
+.skillRounded,
+.skillRoundedBgcolor {
+  display: flex;
+  flex-wrap: wrap;
 }
 
 .skills ul li {
-    font-size: 14px;
-    margin: 0 8px 8px 0;
+  font-size: 14px;
+  margin: 0 8px 8px 0;
 }
 
 .skillRounded li {
-    padding: 4px 6px !important;
-    border: 1px solid #D8A65D;
-    line-height: 1.15 !important;
-    list-style-type: none;
-    border-radius: 6px;
+  padding: 4px 6px !important;
+  border: 1px solid #D8A65D;
+  line-height: 1.15 !important;
+  list-style-type: none;
+  border-radius: 6px;
 }
 
 
 
 .sectionList:not(:last-child) {
-    padding-bottom: 10px;
+  padding-bottom: 10px;
 }
 
 .company {
-    display: inline-block;
-    color: black;
-    font-size: 14px;
-    font-weight: bold;
+  display: inline-block;
+  color: black;
+  font-size: 14px;
+  font-weight: bold;
 }
 
-.date, .float-right {
-    float: right;
+.date,
+.float-right {
+  float: right;
 }
 
 .date {
-    background: #479099;
-    border-radius: 3px;
-    color: #fff;
-    padding: 2px 6px;
-    font-size: 12px;
-    font-weight: 400;
-    line-height: 1.2;
+  background: #479099;
+  border-radius: 3px;
+  color: #fff;
+  padding: 2px 6px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.2;
 }
 
 .degree-field {
-    font-size: 14px;
-    color: #222;
-    font-weight: bold;
-    margin: 0px;
+  font-size: 14px;
+  color: #222;
+  font-weight: bold;
+  margin: 0px;
 }
 
 .city-state {
-    font-size: 12px;
-    color: #479099;
-    display: block;
+  font-size: 12px;
+  color: #479099;
+  display: block;
 }
 
-.sectionDetails .data + .description {
-    margin-top: 30px;
-}
-
-.description {
-    font-size: 14px;
+.sectionDetails .data+.description {
+  margin-top: 30px;
 }
 
 .description {
-    font-family: Arial;
-    font-size: 14px;
+  font-size: 14px;
+}
+
+.description {
+  font-family: Arial;
+  font-size: 14px;
 }
 
 .experience .sectionDetails:not(:last-child) {
-    margin-bottom: 16px;
+  margin-bottom: 16px;
 }
 
 .dataRow {
-    width: 100%;
-    margin-bottom: 4px;
+  width: 100%;
+  margin-bottom: -15px;
 }
 
 
 .job-title {
-    display: inline-block;
-    color: black;
-    font-size: 13px;
-    font-weight: 400;
+  display: inline-block;
+  color: black;
+  font-size: 13px;
+  font-weight: 400;
 }
 
 .city-state {
-    font-size: 12px;
-    color: #479099;
-    display: block;
+  font-size: 12px;
+  color: #479099;
+  display: block;
 }
