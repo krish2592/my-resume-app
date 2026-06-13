@@ -252,16 +252,15 @@
 
 .add_section {
   padding-bottom: 15px;
-  /* background-color: #D8A65D;
-  color: white;
-  font-size: 13px;
-  line-height: 1.2;
-  padding: 6px 25px;
-  position: relative;
-  text-align: left;
-  width: 100%;
-  box-sizing: border-box;
-  display: inline-block; */
+}
+
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
 }
 
 .address {
@@ -308,6 +307,10 @@
     margin-right: 10px;
     min-width: 15px;
     display: inline-block;
+}
+
+.sectionDetails {
+  margin-top: 21px;
 }
 
 .skillRounded, .skillRoundedBgcolor {
@@ -359,6 +362,7 @@
     font-size: 14px;
     color: #222;
     font-weight: bold;
+    margin: 0px;
 }
 
 .city-state {
@@ -368,7 +372,7 @@
 }
 
 .sectionDetails .data + .description {
-    margin-top: 6px;
+    margin-top: 30px;
 }
 
 .description {

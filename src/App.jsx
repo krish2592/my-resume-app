@@ -24,7 +24,7 @@ function App() {
 
   return (
     <>
-      <div className='main-container' style={{ height: "1557px" }}>
+      <div className='main-container'>
         <div className="a4-page">
           <section>
             <div className='name-photo-container'>
@@ -34,7 +34,7 @@ function App() {
                 </div>
               </div>
               <div className='profile_pic'>
-                <img id='profile_pic_css' src='/photo_profile.jpg' alt='profile'/>
+                <img id='profile_pic_css' src='/photo_profile.jpg' alt='profile' />
               </div>
             </div>
 
@@ -73,9 +73,9 @@ function App() {
                 Summary
               </h2>
             </div>
-            <div>
+            <div className="description">
               <p>
-                <p>Experienced in software, electrical, and teaching domains, with a strong ability to integrate knowledge across disciplines, think analytically, and apply cross-functional solutions to complex technical challenges.</p>
+                Experienced in software, electrical, and teaching domains, with a strong ability to integrate knowledge across disciplines, think analytically, and apply cross-functional solutions to complex technical challenges.
               </p>
             </div>
           </section>
